@@ -17,7 +17,7 @@ que se abordará en el Tema 3.
 
  Material | Tipo | Acceso |
 |---|---|---|
-| Diapositivas Tercera Sesión | Presentación (PDF) | [Consultar PDF]([https://github.com/jlso1o/futurologia-aprendizaje/blob/main/_pages/Sesion3-Diapositivas.pdf](https://github.com/jlso1o/futurologia-aprendizaje/blob/main/_pages/Sesion3-Diapositivas.pdf)) |
+| Diapositivas Tercera Sesión | Presentación (PDF) | [Consultar PDF]([https://github.com/jlso1o/futurologia-aprendizaje/blob/main/_pages/Sesion3-Diapositivas.pdf] |
 | Innovación social y frugal: ¿de qué estamos hablando? | Artículo científico · Español | [Consultar PDF](https://github.com/jlso1o/futurologia-aprendizaje/blob/main/_pages/InnovacionSocialFrugal.pdf) |
 | Cognitive Architecture and Instructional Design: 20 Years Later | Artículo científico · Inglés | [Consultar PDF](https://github.com/jlso1o/futurologia-aprendizaje/blob/main/_pages/Cognitive%20Architecture%20and%20Instructional.pdf) |
 | Lecciones aprendidas de la Enseñanza en el nivel adecuado: Campamentos MIA | Informe UNICEF · Español | [Consultar PDF](https://github.com/jlso1o/futurologia-aprendizaje/blob/main/_pages/Ensen%CC%83anza%20en%20el%20nivel%20adecuadoUnicef.pdf) |
